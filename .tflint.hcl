@@ -1,8 +1,8 @@
 plugin "terraform" {
   enabled = true
-  preset  = "recommended"
+  preset  = "all"
 }
 plugin "terraform" {
   enabled = true
-  preset  = "recommended"
+  preset  = "all"
 }
